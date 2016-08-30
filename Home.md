@@ -1,18 +1,21 @@
 Welcome to the xitu-fake wiki!
 
-# 页面接口
-## 首页: 
+## 页面接口
+### 首页: 
 * 路由：/
 * html: index.html（未登录），index-login.html（已登录）
 
-## 用户个人主页：
+### 用户个人主页：
 * 路由：/user/user_id, 其中user_id是用户id，整数
 * html: user.html
 
-# API接口
-## 获取文章列表接口
+## API接口
+### 获取文章列表接口
 * 路由：/api/articles
 * 参数：
+1. last_one: 上一条文章id，默认值为0
+2. count: 每一页数据条数，默认值为10
+3. cate_id：分类id，默认值为空，即不按照文章分类查询进行查询
 * 成功：{
 msg: "",
 code: 1,
